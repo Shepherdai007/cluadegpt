@@ -1,0 +1,36 @@
+{
+  "name": "ShepherdAI Ultra",
+  "short_name": "ShepherdAI",
+  "description": "Multi-AI Super System — GPT, Claude & Tavily in one app",
+  "start_url": "./ShepherdAI.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#060c06",
+  "theme_color": "#060c06",
+  "scope": "./",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "New Chat",
+      "short_name": "New Chat",
+      "description": "Start a new conversation",
+      "url": "./ShepherdAI.html",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
