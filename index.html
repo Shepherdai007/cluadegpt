@@ -1559,7 +1559,7 @@ async function callClaude(messages, systemPrompt, imageFiles) {
   }
 
   const body = { model: 'claude-sonnet-4-5', max_tokens: 2048, system: systemPrompt, messages: apiMsgs };
-  const res = await fetch('https://api.anthropic.com/v1/messages', {
+  const res = await fetch('https://shepherdai-proxy.shepherdaitimeless.workers.dev/v1/messages', {
     method: 'POST', headers, body: JSON.stringify(body)
   });
   if (!res.ok) {
